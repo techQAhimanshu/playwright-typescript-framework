@@ -4,7 +4,7 @@ dotenv.config();
 
 export const ENV = {
     
-    BASE_URL: process.env.BASE_URL || 'https://automationexercise.com',
+    BASE_URL: process.env.BASE_URL,
     BROWSER: process.env.BROWSER!,
     HEADLESS: process.env.HEADLESS === 'true',
     USERNAME: process.env.USERNAME!,
